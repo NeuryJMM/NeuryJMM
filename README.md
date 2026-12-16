@@ -17,7 +17,7 @@
 
 <img src="./assets/terminal.svg" alt="terminal" align="right" width="46%">
 
-Estudiante de ciberseguridad en el **ITLA**, construyendo una base práctica en **redes, administración de sistemas, infraestructura y seguridad**.
+Estudiante de término de ciberseguridad en el **ITLA**, construyendo una base práctica en **redes, administración de sistemas, infraestructura y seguridad**.
 
 Mi trabajo se centra en entornos técnicos controlados donde puedo:
 
